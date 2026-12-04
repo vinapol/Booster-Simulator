@@ -1,6 +1,6 @@
 # 3D Booster Simulation & Deep RL Autopilot
 
-A 3D 6-DOF (Degrees of Freedom) simulation and Deep Reinforcement Learning (DRL) control system for the vertical landing of a SpaceX Falcon-like booster. The project uses a hybrid control architecture combining a classical cascade PID autopilot with a **Soft Actor-Critic (SAC)** neural network to achieve precise landings under extreme conditions, such as 60 m/s (216 km/h) hurricane-force winds.
+A 3D 6-DOF (Degrees of Freedom) simulation and Deep Reinforcement Learning (DRL) control system for the vertical landing of a SpaceX Falcon-like booster. The project uses a hybrid control architecture combining a classical cascade PID autopilot with a **Soft Actor-Critic (SAC)** neural network to achieve precise landings under extreme conditions. Trained with winds up to 35 m/s, it also survived a 60 m/s (216 km/h) gust in an out-of-distribution stress test.
 
 The agent is trained in Python using **PyTorch** and **Stable-Baselines3**, and the trained actor's weights are exported to a lightweight, custom C++ inference engine. The C++ simulator runs a Runge-Kutta 4 (RK4) physics solver and renders the flight in real-time at 60 FPS using **OpenGL** and **SDL2**.
 
